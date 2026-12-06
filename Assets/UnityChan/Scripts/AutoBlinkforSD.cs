@@ -1,4 +1,4 @@
-﻿//
+//
 //AutoBlinkforSD.cs
 //SDユニティちゃん用オート目パチスクリプト
 //2014/12/10 N.Kobayashi

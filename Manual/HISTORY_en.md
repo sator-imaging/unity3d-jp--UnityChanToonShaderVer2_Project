@@ -1,4 +1,4 @@
-﻿# Release History of UTS2
+# Release History of UTS2
 ## Version
 ### 2022/06/14: 2.0.9 Release: new features added.    
 * Changed release environment to Unity 2019.4.31f1, tested with Unity 2020.3.x LTS, 2021.3.x LTS, and Unity 2022.1.1f1.  

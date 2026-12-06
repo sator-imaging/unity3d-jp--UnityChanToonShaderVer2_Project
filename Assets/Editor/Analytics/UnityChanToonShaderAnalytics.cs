@@ -1,4 +1,4 @@
-﻿using UnityEditor;
+using UnityEditor;
 
 namespace UnityEditor.Rendering.UTS2 {
     internal static class SharpZipLibAnalytics {

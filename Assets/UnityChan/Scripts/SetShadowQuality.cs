@@ -1,4 +1,4 @@
-﻿//
+//
 // QualitySettings/Shadows内のShadow Distance/Shadow Cascades/Cascade splitsをシーンから設定する.
 //
 //

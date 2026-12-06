@@ -1,4 +1,4 @@
-﻿//
+//
 //IKCtrlRightHand.cs
 //
 //Sample script for IK Control of Unity-Chan's right hand.

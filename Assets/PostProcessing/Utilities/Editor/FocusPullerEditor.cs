@@ -1,4 +1,4 @@
-﻿// Utility scripts for the post processing stack
+// Utility scripts for the post processing stack
 // https://github.com/keijiro/PostProcessingUtilities
 
 using UnityEngine;

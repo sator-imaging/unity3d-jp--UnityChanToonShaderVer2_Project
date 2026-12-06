@@ -1,4 +1,4 @@
-﻿//UCTS_ShadowCaster.cginc
+//UCTS_ShadowCaster.cginc
 //Unitychan Toon Shader ver.2.0
 //v.2.0.9
 //nobuyuki@unity3d.com

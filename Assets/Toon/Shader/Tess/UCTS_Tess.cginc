@@ -1,4 +1,4 @@
-﻿//UCTS_Tess.cginc
+//UCTS_Tess.cginc
 //Unitychan Toon Shader ver.2.0
 //v.2.0.9
 //nobuyuki@unity3d.com

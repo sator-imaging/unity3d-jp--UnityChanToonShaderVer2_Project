@@ -1,4 +1,4 @@
-﻿# 【ユニティちゃんトゥーンシェーダー 2.0 (UTS2) Ver.2.0.9】
+# 【ユニティちゃんトゥーンシェーダー 2.0 (UTS2) Ver.2.0.9】
 ---
 <img width = "800" src="Manual/Images_jpg/UTS2_TopImage00.jpg">
 
