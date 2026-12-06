@@ -1,4 +1,4 @@
-﻿# UTS2リリース履歴
+# UTS2リリース履歴
 ## Version
 ### 2022/06/14：2.0.9 Release：新規機能追加    
 * リリース環境を、Unity 2019.4.31f1に変更。Unity 2020.3.x LTS、Unity 2021.3.x LTS、Unity 2022.1.1f1での動作確認。  

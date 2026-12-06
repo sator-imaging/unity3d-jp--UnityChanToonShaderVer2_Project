@@ -1,4 +1,4 @@
-﻿# ユニティちゃんトゥーンシェーダー 2.0 v.2.0.9 マニュアル
+# ユニティちゃんトゥーンシェーダー 2.0 v.2.0.9 マニュアル
 ### 2022/05/23 Nobuyuki Kobayashi (Unity Technologies Japan)
 ***Read this document in other languages: [English](./UTS2_Manual_en.md)***  
 

@@ -1,4 +1,4 @@
-﻿//
+//
 //SpingManager.cs for unity-chan!
 //
 //Original Script is here:
